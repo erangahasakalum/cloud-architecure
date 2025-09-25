@@ -123,7 +123,7 @@ A modern React + TypeScript frontend powered by Vite, Material UI, and Axios.
 
 ## Project Demo Video
 You can watch the demo here:  
-[Watch on Google Drive](https://drive.google.com/drive/folders/1mSjgTxyEjO0e0cS-WyBdkq9xGCUNvRi_?usp=sharing)
+[Watch on Google Drive](https://drive.google.com/file/d/1RIfSC7eLOnInjYjMDLIqQDpNNCmcCuck/view?usp=sharing)
 
 
 ## Build & Run
