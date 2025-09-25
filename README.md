@@ -1,7 +1,7 @@
 ## Student Information
-- Name: Sandul Rusara
-- Registration Number: 2301671060
-- Email: sandulrusara8@gmail.com
+- Name: Eranga Hasakalum
+- Registration Number: 2301671059
+- Email: erangahasakalum6761@gmail.com
 
 # Cloud Enabled Deployment In Action with AWS
 
